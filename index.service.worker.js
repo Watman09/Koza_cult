@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798875060|10848245';
+const CACHE_VERSION = '1798876210|15988946';
 /** @type {string} */
 const CACHE_PREFIX = 'Crazy Cult-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
